@@ -2,7 +2,7 @@ module github.com/PjSalty/terraform-provider-unifi
 
 go 1.26.0
 
-toolchain go1.27.5
+toolchain go1.26.12
 
 require (
 	github.com/filipowm/go-unifi/v2 v2.0.0
